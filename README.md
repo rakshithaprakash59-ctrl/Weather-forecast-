@@ -51,9 +51,7 @@ const apiKey = "YOUR_API_KEY";
 
 5. Open `index.html` in your browser.
 
-## 📷 Screenshot
 
-Add a screenshot of your project here.
 
 ## 🔮 Future Improvements
 
